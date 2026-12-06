@@ -1,16 +1,51 @@
-# React + Vite
+# ERP Frontend - Sistema de Gestión para Cevichería
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web (SPA) del sistema de gestión (ERP) de una cevichería. Ofrece
+interfaces diferenciadas por rol: administrador, cajero, cocina y mozo.
 
-Currently, two official plugins are available:
+## Tecnologías
+- React 19
+- Vite 7
+- React Router (rutas y rutas protegidas)
+- Axios (consumo de la API REST)
+- Stripe (formulario de pago)
+- SheetJS / xlsx (generación de reportes en Excel)
+- ESLint
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Funcionalidades
+- Inicio de sesión y rutas protegidas según el rol del usuario
+- Panel del cajero con formulario de pago integrado con Stripe
+- Vistas para administrador, cocina y mozo
+- Consumo de la API REST del backend con Axios
+- Generación de reportes en Excel
 
-## React Compiler
+## Estructura del proyecto
+- `src/api`: conexión con el backend
+- `src/pages`: pantallas por rol (admin, cajero, cocina, mozo) y login
+- `src/routes`: rutas protegidas
+- `src/context`: estado global
+- `src/utils`: utilidades (generación de Excel)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Cómo ejecutarlo
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Geremy-L/NOMBRE-DEL-REPO-FRONTEND.git
+   cd NOMBRE-DEL-REPO-FRONTEND
+   ```
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+3. Configura la URL del backend y tu clave pública de Stripe (en modo de prueba)
+   según lo que use tu proyecto.
+4. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
 
-## Expanding the ESLint configuration
+## Backend
+El backend está hecho con Java y Spring Boot:
+https://github.com/Geremy-L/Backend_ERP
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Autor
+Geremy Lapa Bohorques - [LinkedIn](https://www.linkedin.com/in/geremy-lapa-8aa140417/)
