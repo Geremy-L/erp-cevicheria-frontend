@@ -29,15 +29,15 @@ interfaces diferenciadas por rol: administrador, cajero, cocina y mozo.
 ## Cómo ejecutarlo
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/Geremy-L/NOMBRE-DEL-REPO-FRONTEND.git
-   cd NOMBRE-DEL-REPO-FRONTEND
+   git clone https://github.com/Geremy-L/erp-cevicheria-frontend.git
+   cd erp-cevicheria-frontend
    ```
 2. Instala las dependencias:
    ```bash
    npm install
    ```
-3. Configura la URL del backend y tu clave pública de Stripe (en modo de prueba)
-   según lo que use tu proyecto.
+3. Configura la URL del backend (en `src/api`) y tu clave pública de Stripe
+   en modo de prueba.
 4. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
